@@ -1,0 +1,11 @@
+{
+  "name": "buglens-spot-the-bug",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BugLens: Spot the Bug — Manual QA AR Bug Hunt lens for Learn AR with SPECS.",
+  "scripts": {
+    "test": "node --test tests/bugCatalog.test.mjs",
+    "assets": "python3 scripts/generate_assets.py"
+  }
+}
